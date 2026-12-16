@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Asistente digital Velma · Enero–agosto 2026 · GHL Hoteles</title>
+<title>Velma (Chatbot) · Enero–noviembre 2026 · GHL Hoteles</title>
 <style>
 :root{--navy:#023859;--deepsea:#2A5E95;--blueblood:#6399BA;--gray:#808080;--glossy:#D1D1D1;
  --pos:#74AD52;--neg:#D72D41;--neu:#FFC75F;--soft:#F6F8FA}
@@ -144,6 +144,15 @@ header.cover{margin-bottom:0}
 .panel.on{display:block}
 @media(max-width:980px){.tabs .wrap{padding:0 18px;justify-content:flex-start}.tabs button{padding:13px 14px;font-size:12.5px}}
 @media print{.tabs{display:none}.panel{display:block!important}}
+
+table.mini{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:4px}
+table.mini thead th{background:var(--navy);color:#fff;font-weight:600;text-align:left;padding:10px 12px;
+ font-size:11px;letter-spacing:.05em;text-transform:uppercase}
+table.mini thead th:not(:first-child),table.mini tbody td:not(:first-child){text-align:right;
+ font-variant-numeric:tabular-nums}
+table.mini tbody td{padding:10px 12px;border-bottom:1px solid #EDEFF1}
+table.mini tbody tr:last-child td{border-bottom:0}
+table.mini tbody tr:nth-child(even){background:#FAFBFC}
 </style>
 </head>
 <body>
@@ -156,7 +165,7 @@ header.cover{margin-bottom:0}
     Resultados de 2026 a la fecha, comparados con el mismo período de 2025.</p>
     <div class="metaline">
       <div>Alcance<b>42 hoteles · 5 países</b></div>
-      <div>Período<b>1 de enero – 30 de septiembre de 2026</b></div>
+      <div>Período<b>1 de enero – 30 de noviembre de 2026</b></div>
     </div>
   </div>
 </header>
@@ -168,24 +177,24 @@ header.cover{margin-bottom:0}
 <section>
   <h2>Cifras del período</h2><div class="rule"></div>
   <div class="kpis">
-    <div class="kpi"><div class="n">35.531</div><div class="l">Conversaciones atendidas</div></div>
-    <div class="kpi"><div class="n">13.517</div><div class="l">Cotizaciones de alojamiento generadas</div></div>
-    <div class="kpi"><div class="n">670</div><div class="l">Reservas confirmadas</div></div>
-    <div class="kpi"><div class="n">1.613</div><div class="l">Número de noches confirmadas (RN)</div></div>
-    <div class="kpi accent"><div class="n">$278.908 USD</div><div class="l">Ingreso confirmado</div></div>
+    <div class="kpi"><div class="n">42.305</div><div class="l">Conversaciones atendidas</div></div>
+    <div class="kpi"><div class="n">16.466</div><div class="l">Cotizaciones de alojamiento generadas</div></div>
+    <div class="kpi"><div class="n">916</div><div class="l">Reservas confirmadas</div></div>
+    <div class="kpi"><div class="n">2.255</div><div class="l">Número de noches confirmadas (RN)</div></div>
+    <div class="kpi accent"><div class="n">$353.970 USD</div><div class="l">Ingreso confirmado</div></div>
   </div>
 </section>
 
 <section>
   <h2>Autonomía de Velma</h2><div class="rule"></div>
-  <h3>634 de las 670 cotizaciones confirmadas se cerraron sin intervención humana</h3>
+  <h3>872 de las 916 cotizaciones confirmadas se cerraron sin intervención humana</h3>
   <p class="lead">El <b>94,6 %</b> de las cotizaciones confirmadas en el período las cerró Velma por sí
-  misma, de principio a fin. Las 36 restantes se cerraron con seguimiento comercial del hotel sobre la
-  información que Velma había capturado. En la atención ocurre lo mismo: el <b>87 %</b> de los temas
+  misma, de principio a fin. Las 44 restantes se cerraron con seguimiento comercial del hotel sobre la
+  información que Velma había capturado. En la atención ocurre lo mismo: el <b>83 %</b> de los temas
   consultados se resolvió dentro del chatbot, sin llegar a recepción ni a reservas.</p>
   <div class="kpis k2">
-    <div class="kpi"><div class="n">634</div><div class="l">Cotizaciones confirmadas de forma autónoma</div></div>
-    <div class="kpi"><div class="n">36</div><div class="l">Cotizaciones confirmadas con seguimiento comercial</div></div>
+    <div class="kpi"><div class="n">872</div><div class="l">Cotizaciones confirmadas de forma autónoma</div></div>
+    <div class="kpi"><div class="n">44</div><div class="l">Cotizaciones confirmadas con seguimiento comercial</div></div>
   </div>
 </section>
 
@@ -193,32 +202,31 @@ header.cover{margin-bottom:0}
   <h2>Evolución frente a 2025</h2><div class="rule"></div>
   <h3>La herramienta rinde más este año que el anterior</h3>
   <p class="lead">Velma convierte mejor, escala menos consultas al hotel y entrega una base de contactos
-  más aprovechable que hace un año. La comparación toma enero a agosto en ambos años, los meses
-  disponibles del período de 2025.</p>
+  más aprovechable que hace un año. La comparación toma enero a noviembre en ambos años.</p>
   <div class="tsearch">
     <input id="q_cmp" type="text" placeholder="Buscar indicador…">
     <span class="cnt" id="c_cmp"></span>
     <span class="hint">Haz clic en cualquier columna para ordenarla</span>
   </div>
   <div class="tblwrap"><table id="tbl_cmp"></table></div>
-  <p class="note">El ingreso confirmado se mantuvo estable atendiendo una cuarta parte menos de solicitudes:
-  la mejora en la tasa de conversión y en el ticket promedio de la reserva —de $382 USD a $417 USD— compensó
-  el menor volumen de entrada.</p>
+  <p class="note">El ingreso confirmado creció un 6,8 % atendiendo un 22 % menos de solicitudes:
+  la mejora en la tasa de conversión y en el ticket promedio de la reserva —de $358 USD a $386 USD— más que
+  compensó el menor volumen de entrada.</p>
 </section>
 </div>
 
 <div class="panel " id="p1">
 <section>
   <h2>Desempeño por hotel</h2><div class="rule"></div>
-  <h3>Cinco hoteles concentran el 52 % del ingreso confirmado</h3>
+  <h3>Cinco hoteles concentran el 51 % del ingreso confirmado</h3>
   <p class="lead">Estos son los cinco hoteles que más ingreso confirmado generaron a través de Velma
-  durante el período. Entre los cinco reúnen el 52 % del total del portafolio, y GHL Sunrise San Andrés
-  aporta por sí solo una cuarta parte.</p>
+  durante el período. Entre los cinco reúnen el 51 % del total del portafolio, y GHL Sunrise San Andrés
+  aporta por sí solo casi una cuarta parte.</p>
   <div class="cards" id="top5"></div>
   <p class="lead" style="margin-top:26px">La tabla lista las 42 propiedades en orden descendente por
   ingreso confirmado. El costo de Velma <b>varía según la propiedad</b>, entre $43 y $179 USD mensuales
   de acuerdo con el tamaño y el plan de cada hotel: en conjunto son $4.238 USD al mes, equivalentes a
-  <b>$38.142 USD</b> en los nueve meses del período frente a los $278.908 USD confirmados a través del
+  <b>$46.312 USD</b> en los once meses del período frente a los $353.970 USD confirmados a través del
   canal. La columna de rentabilidad compara el ingreso de cada hotel con su propio costo.</p>
   <div class="tsearch">
     <input id="q_rank" type="text" placeholder="Buscar hotel…">
@@ -227,38 +235,52 @@ header.cover{margin-bottom:0}
   </div>
   <div class="tblwrap stickyhead"><table id="tbl_rank"></table></div>
   <p class="note">Número de noches (RN) = noches × habitaciones de cada confirmación de alojamiento.
-  Costo del período = fee mensual de la propiedad por los nueve meses. Rentabilidad = retorno del ingreso
+  Costo del período = fee mensual de la propiedad por los once meses, ya descontada la exoneración vigente desde noviembre. Rentabilidad = retorno del ingreso
   confirmado sobre ese costo; en rojo, las propiedades que aún no lo cubren.</p>
   <div class="callout watch">
-    <p><b>Nueve propiedades aún no cubren su costo</b> y ya están mapeadas y en análisis: GHL Lago
-    Titicaca, GHL Montería, Sonesta Bucaramanga, Tequendama Bogotá, Sonesta Loja, Collection Hamilton,
-    San Lázaro Cartagena, Style Barrancabermeja y Posadas del Inca Puno, esta última sin ninguna
-    confirmación en el período. Para cada una se revisa si hay margen de maniobra por la vía del
+    <p><b>Siete propiedades aún no cubren su costo</b> y ya están mapeadas y en análisis: GHL Montería, GHL Lago Titicaca, Sonesta Loja, Collection Hamilton, San Lázaro Cartagena, Style Barrancabermeja y Posadas del Inca Puno, esta última sin ninguna confirmación en el período. Son dos menos que en el corte anterior:
+    Sonesta Bucaramanga y Tequendama Bogotá pasaron a cubrirlo. Para cada una se revisa si hay margen de maniobra por la vía del
     contenido, los diálogos y la captación de cotizaciones; donde el canal no resulte determinante para
     esa propiedad, se evaluará limitarlo.</p>
   </div>
+
+  <p class="grouplbl">Exoneración vigente desde noviembre de 2026</p>
+  <p class="lead">Tras la negociación con el proveedor, <b>cinco de las siete propiedades que no cubren
+  su costo quedaron exoneradas total o parcialmente de la facturación</b> a partir de noviembre. El fee
+  conjunto de esas cinco pasó de $459 a $153 USD mensuales, un 67 % menos, y el costo del portafolio
+  bajó de $4.238 a $3.932 USD al mes. El efecto sobre el período es todavía pequeño porque alcanza a un
+  solo mes; a partir de ahora opera completo.</p>
+  <div class="tblwrap"><table class="mini"><thead><tr>
+    <th>Propiedad</th><th>Exoneración</th><th>Fee anterior</th><th>Fee desde noviembre</th>
+  </tr></thead><tbody>
+    <tr><td>Sonesta Posadas del Inca Puno</td><td>−100 %</td><td>$104 USD</td><td>$0 USD</td></tr>
+    <tr><td>Sonesta Loja</td><td>−75 %</td><td>$104 USD</td><td>$26 USD</td></tr>
+    <tr><td>GHL Style Barrancabermeja</td><td>−75 %</td><td>$104 USD</td><td>$26 USD</td></tr>
+    <tr><td>GHL Hotel San Lázaro Cartagena</td><td>−40 %</td><td>$104 USD</td><td>$62 USD</td></tr>
+    <tr><td>GHL Collection Hamilton</td><td>−10 %</td><td>$43 USD</td><td>$39 USD</td></tr>
+  </tbody></table></div>
 </section>
 </div>
 
 <div class="panel " id="p2">
 <section>
   <h2>Volumen de demanda</h2><div class="rule"></div>
-  <h3>Velma sostiene 1.502 cotizaciones de alojamiento al mes en todo el portafolio</h3>
-  <p class="lead">Cada hotel atiende en promedio <b>94 conversaciones al mes</b> sobre temas de todo
+  <h3>Velma sostiene 1.497 cotizaciones de alojamiento al mes en todo el portafolio</h3>
+  <p class="lead">Cada hotel atiende en promedio <b>92 conversaciones al mes</b> sobre temas de todo
   tipo, y <b>36 de ellas</b> terminan en una cotización de alojamiento. El flujo se mantiene estable a
   lo largo del año, sin caídas estacionales relevantes.</p>
   <p class="grouplbl">Promedio mensual por hotel</p>
   <div class="kpis k2">
-    <div class="kpi"><div class="n">94</div><div class="l">Conversaciones</div></div>
+    <div class="kpi"><div class="n">92</div><div class="l">Conversaciones</div></div>
     <div class="kpi"><div class="n">36</div><div class="l">Cotizaciones de alojamiento</div></div>
   </div>
   <p class="grouplbl">Promedio semanal por hotel</p>
   <div class="kpis k2">
-    <div class="kpi"><div class="n">22</div><div class="l">Conversaciones</div></div>
+    <div class="kpi"><div class="n">21</div><div class="l">Conversaciones</div></div>
     <div class="kpi"><div class="n">8</div><div class="l">Cotizaciones de alojamiento</div></div>
   </div>
-  <p class="note">Promedios del portafolio: 35.531 conversaciones y 13.517 cotizaciones repartidas entre
-  42 hoteles y los nueve meses del período.</p>
+  <p class="note">Promedios del portafolio: 42.305 conversaciones y 16.466 cotizaciones repartidas entre
+  42 hoteles y los once meses del período.</p>
   <div class="toggle" id="tg">
     <button class="on" data-v="cot">Cotizaciones</button>
     <button data-v="conv">Conversaciones</button>
@@ -279,11 +301,11 @@ header.cover{margin-bottom:0}
   <h3>Cada conversación deja un contacto con intención de viaje declarada</h3>
   <p class="lead">Además de asistir al huésped, Velma recopila de forma orgánica nombre, correo,
   teléfono, hotel de interés, fechas y número de huéspedes. Es una base propia, sin costo de captación,
-  con <b>34 días de margen</b> para trabajarla antes de la fecha de llegada.</p>
+  con <b>31 días de margen</b> para trabajarla antes de la fecha de llegada.</p>
   <div class="kpis k3">
-    <div class="kpi"><div class="n">13.020</div><div class="l">Correos electrónicos únicos capturados</div></div>
-    <div class="kpi"><div class="n">9.534</div><div class="l">Contactos con autorización explícita de contacto</div></div>
-    <div class="kpi"><div class="n">4.605</div><div class="l">Contactos con número telefónico</div></div>
+    <div class="kpi"><div class="n">15.721</div><div class="l">Correos electrónicos únicos capturados</div></div>
+    <div class="kpi"><div class="n">11.635</div><div class="l">Contactos con autorización explícita de contacto</div></div>
+    <div class="kpi"><div class="n">5.736</div><div class="l">Contactos con número telefónico</div></div>
   </div>
 
   <p class="grouplbl" style="margin-top:26px">Qué estamos haciendo con esa base</p>
@@ -292,17 +314,22 @@ header.cover{margin-bottom:0}
   quiso reservar con él y no lo hizo.</p>
   <div class="grid2">
     <div class="card hi">
-      <div class="tag">Sonesta Pereira · desde junio de 2025</div>
+      <div class="tag">Siete propiedades · piloto desde junio de 2025</div>
       <div class="nm">El hotel contacta una por una las cotizaciones</div>
       <ul class="mini">
         <li>Una persona del hotel revisa las cotizaciones que Velma genera cada día.</li>
         <li>Contacta directamente a quien pidió la cotización y no la confirmó.</li>
         <li>Acompaña la conversación hasta cerrar la reserva.</li>
       </ul>
+      <p style="margin:10px 0 0;font-size:12.5px;color:#555;line-height:1.55">Arrancó en Sonesta Pereira en junio de 2025 y
+      <b>desde octubre de 2026 opera en seis propiedades más</b>: Sonesta Arequipa, Sonesta Bogotá,
+      GHL Abadía Plaza, GHL Relax Hotel Sunrise, GHL Relax Hotel Corales de Indias y GHL Relax Hotel
+      Costa Azul.</p>
       <div class="res"><span>Qué gana el hotel</span>Recupera ventas que se habrían perdido y las cierra
-      en canal directo, sin comisión de intermediarios. Cerró el período con <b>75 confirmaciones</b>, la
-      cifra más alta del portafolio, y aporta <b>16 de las 36</b> reservas que el portafolio cerró con
-      gestión comercial.</div>
+      en canal directo, sin comisión de intermediarios. Sonesta Pereira, la propiedad con más recorrido
+      en el esquema, cerró el período con <b>92 confirmaciones</b>, la cifra más alta del portafolio.
+      En conjunto, el seguimiento comercial sumó <b>44 reservas</b> que el chatbot no habría cerrado
+      por sí solo.</div>
     </div>
     <div class="card hi">
       <div class="tag">GHL Style Bogotá Occidente y Yopal</div>
@@ -345,9 +372,12 @@ header.cover{margin-bottom:0}
       <div><span class="num">05</span><span class="txt">Varios temas en una misma conversación</span></div>
       <div><span class="num">06</span><span class="txt">Oportunidades de mejora</span></div>
     </div>
-    <p class="small">La evaluación toma como línea base el histórico de los últimos tres a seis meses y
-    cierra el 5 de octubre de 2026. Con los resultados consolidados se define la extensión al resto de
-    las propiedades.</p>
+    <p class="small">La evaluación toma como línea base el histórico de los últimos tres a seis meses.</p>
+    <div class="callout" style="margin-top:18px">
+      <p><b>A partir de enero el nuevo modelo se implementa en todas las propiedades del portafolio.</b>
+      La prueba sobre los cuatro hoteles tipo Luxury dio paso a la extensión completa: el resto de los
+      hoteles pasa al modelo generativo con los mismos criterios de evaluación.</p>
+    </div>
   </div>
 
   <div class="evo">
@@ -372,15 +402,17 @@ header.cover{margin-bottom:0}
     interés en dejarlo.</p>
   </div>
 </section>
+
+
 </div>
 
 
 
-<footer>Elaborado por: Agencia Digital · Dirección de Mercadeo · Oficina Central GHL · Septiembre 2026</footer>
+<footer>Elaborado por: Agencia Digital · Dirección de Mercadeo · Oficina Central GHL · Diciembre 2026</footer>
 </div>
 
 <script>
-const D = {"tot": {"conv": 35531, "cot": 13517, "conf": 670, "auto": 634, "staff": 36, "noches": 1613, "usdConf": 278908, "hoteles": 42, "meses": ["Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep"], "emailsUnic": 13020, "optin": 9534, "tels": 4605, "ratioConv": 2.6286, "costoTotal": 38142, "cmp": [{"k": "Conversión de cotizaciones en confirmaciones de alojamiento", "sub": "Del total de cotizaciones generadas, cuántas terminaron en alojamiento confirmado.", "a": "4,2 %", "b": "5,0 %", "d": "0,8 pp", "dir": "up"}, {"k": "Diálogos de consulta resueltos sin escalar al hotel", "sub": "De los temas consultados, los que Velma resolvió sin pedir contacto con el hotel.", "a": "81 %", "b": "87 %", "d": "6 pp", "dir": "up"}, {"k": "Consultas sin respuesta de Velma", "sub": "Temas para los que el chatbot no encontró respuesta.", "a": "7 %", "b": "3 %", "d": "4 pp", "dir": "down"}, {"k": "Confirmaciones de alojamiento con seguimiento comercial", "sub": "Confirmaciones cerradas por el hotel trabajando la información que capturó Velma.", "a": "20", "b": "31", "d": "55 %", "dir": "up"}, {"k": "Contactos con autorización, capturados en cotizaciones", "sub": "Personas que dejaron sus datos y autorizaron ser contactadas.", "a": "4.395", "b": "8.578", "d": "95 %", "dir": "up"}, {"k": "Ingreso de las confirmaciones de alojamiento", "sub": "Valor total de las confirmaciones cerradas en el período.", "a": "$248.063 USD", "b": "$251.752 USD", "d": "1,5 %", "dir": "up"}]}, "hoteles": [{"h": "GHL Sunrise San Andres", "cot": 1376, "conf": 57, "noches": 223, "usdConf": 67669, "costo": 981, "roi": 6798.0, "mes": [171, 106, 145, 175, 162, 204, 168, 112, 133]}, {"h": "Sonesta Pereira", "cot": 1048, "conf": 75, "noches": 155, "usdConf": 30801, "costo": 1611, "roi": 1811.9, "mes": [125, 77, 131, 117, 87, 137, 181, 89, 104]}, {"h": "GHL Relax Hotel Club El Puente", "cot": 903, "conf": 45, "noches": 114, "usdConf": 15844, "costo": 936, "roi": 1592.7, "mes": [113, 34, 100, 88, 95, 119, 166, 81, 107]}, {"h": "Park Lake Villarrica", "cot": 653, "conf": 22, "noches": 63, "usdConf": 15128, "costo": 936, "roi": 1516.2, "mes": [104, 73, 52, 56, 67, 92, 96, 63, 50]}, {"h": "GHL Hotel Relax Corales de Indias", "cot": 628, "conf": 28, "noches": 101, "usdConf": 14630, "costo": 981, "roi": 1391.3, "mes": [79, 52, 69, 87, 100, 65, 85, 50, 41]}, {"h": "Sonesta Cartagena", "cot": 733, "conf": 33, "noches": 80, "usdConf": 13328, "costo": 981, "roi": 1258.6, "mes": [115, 62, 90, 63, 55, 69, 120, 83, 76]}, {"h": "GHL Hotel Relax Costa Azul", "cot": 1035, "conf": 21, "noches": 65, "usdConf": 12694, "costo": 936, "roi": 1256.2, "mes": [148, 111, 98, 117, 103, 128, 156, 97, 77]}, {"h": "GHL Hotel Arsenal Cartagena", "cot": 294, "conf": 15, "noches": 51, "usdConf": 10162, "costo": 936, "roi": 985.7, "mes": [29, 15, 42, 24, 35, 20, 45, 48, 36]}, {"h": "Sonesta Arequipa", "cot": 165, "conf": 31, "noches": 79, "usdConf": 9949, "costo": 981, "roi": 914.2, "mes": [13, 16, 8, 16, 10, 16, 35, 27, 24]}, {"h": "GHL Grand Villavicencio", "cot": 586, "conf": 42, "noches": 80, "usdConf": 9831, "costo": 981, "roi": 902.1, "mes": [51, 53, 78, 64, 57, 65, 97, 53, 68]}, {"h": "Sonesta Osorno", "cot": 499, "conf": 33, "noches": 64, "usdConf": 8116, "costo": 981, "roi": 727.3, "mes": [57, 68, 65, 52, 73, 54, 46, 39, 45]}, {"h": "GHL Capital Bogota", "cot": 526, "conf": 30, "noches": 58, "usdConf": 7151, "costo": 981, "roi": 629.0, "mes": [46, 60, 61, 55, 53, 62, 65, 59, 65]}, {"h": "GHL Style Neiva", "cot": 293, "conf": 25, "noches": 53, "usdConf": 6099, "costo": 981, "roi": 521.7, "mes": [21, 16, 26, 35, 47, 59, 41, 26, 22]}, {"h": "Sonesta Ibague", "cot": 383, "conf": 28, "noches": 42, "usdConf": 5988, "costo": 936, "roi": 539.7, "mes": [29, 25, 25, 39, 49, 78, 74, 42, 22]}, {"h": "Sonesta el Olivar Lima", "cot": 185, "conf": 11, "noches": 41, "usdConf": 5022, "costo": 981, "roi": 411.9, "mes": [16, 19, 19, 24, 15, 14, 27, 22, 29]}, {"h": "GHL Style Bogota Occidente", "cot": 212, "conf": 15, "noches": 35, "usdConf": 4453, "costo": 981, "roi": 353.9, "mes": [16, 23, 14, 26, 20, 29, 39, 24, 21]}, {"h": "Sonesta Valledupar", "cot": 392, "conf": 17, "noches": 29, "usdConf": 4073, "costo": 981, "roi": 315.2, "mes": [32, 12, 58, 64, 45, 46, 55, 39, 41]}, {"h": "GHL Barranquilla Atlantico", "cot": 356, "conf": 14, "noches": 32, "usdConf": 3755, "costo": 981, "roi": 282.8, "mes": [46, 20, 54, 34, 44, 53, 50, 24, 31]}, {"h": "Sonesta Bogota", "cot": 156, "conf": 11, "noches": 24, "usdConf": 3581, "costo": 981, "roi": 265.0, "mes": [22, 13, 27, 15, 14, 15, 18, 19, 13]}, {"h": "Bioxury Bogota", "cot": 124, "conf": 7, "noches": 16, "usdConf": 3046, "costo": 936, "roi": 225.4, "mes": [12, 11, 14, 20, 16, 8, 17, 12, 14]}, {"h": "Geotel Antofagasta", "cot": 252, "conf": 15, "noches": 41, "usdConf": 2883, "costo": 981, "roi": 193.9, "mes": [28, 30, 40, 36, 34, 29, 19, 16, 20]}, {"h": "Sonesta Cali", "cot": 222, "conf": 13, "noches": 22, "usdConf": 2599, "costo": 981, "roi": 164.9, "mes": [17, 20, 32, 23, 24, 22, 26, 25, 33]}, {"h": "GHL Porton Medellin", "cot": 157, "conf": 8, "noches": 19, "usdConf": 2587, "costo": 936, "roi": 176.4, "mes": [17, 10, 23, 25, 22, 14, 17, 10, 19]}, {"h": "Makani Luxury Wanderlust", "cot": 191, "conf": 3, "noches": 3, "usdConf": 2552, "costo": 387, "roi": 559.4, "mes": [25, 29, 34, 24, 21, 18, 9, 13, 18]}, {"h": "GHL Collection Armeria Real Bolivar", "cot": 54, "conf": 3, "noches": 11, "usdConf": 2324, "costo": 387, "roi": 500.5, "mes": [7, 3, 14, 9, 5, 1, 3, 5, 7]}, {"h": "Geotel Calama", "cot": 129, "conf": 7, "noches": 17, "usdConf": 2006, "costo": 981, "roi": 104.5, "mes": [13, 15, 6, 17, 13, 15, 19, 15, 16]}, {"h": "Sonesta Cusco", "cot": 150, "conf": 4, "noches": 23, "usdConf": 2004, "costo": 981, "roi": 104.3, "mes": [24, 9, 15, 25, 15, 9, 20, 17, 16]}, {"h": "Biohotel Organic Suites Bogota", "cot": 118, "conf": 7, "noches": 8, "usdConf": 1481, "costo": 936, "roi": 58.2, "mes": [10, 12, 18, 16, 7, 19, 8, 12, 16]}, {"h": "Sonesta Posadas del Inca Yucay", "cot": 103, "conf": 1, "noches": 4, "usdConf": 1276, "costo": 936, "roi": 36.3, "mes": [11, 9, 13, 13, 12, 11, 10, 11, 13]}, {"h": "Latam Hotel Plaza Pradera Quetzaltenango", "cot": 191, "conf": 6, "noches": 8, "usdConf": 1156, "costo": 936, "roi": 23.5, "mes": [15, 17, 26, 27, 23, 24, 20, 18, 21]}, {"h": "GHL Style Yopal", "cot": 107, "conf": 7, "noches": 8, "usdConf": 986, "costo": 936, "roi": 5.3, "mes": [12, 9, 15, 8, 14, 13, 14, 10, 12]}, {"h": "GHL Lago Titicaca", "cot": 132, "conf": 4, "noches": 4, "usdConf": 923, "costo": 981, "roi": -5.9, "mes": [6, 17, 19, 12, 21, 10, 26, 13, 8]}, {"h": "GHL Collection 93", "cot": 76, "conf": 3, "noches": 6, "usdConf": 923, "costo": 387, "roi": 138.5, "mes": [3, 8, 5, 7, 9, 1, 14, 14, 15]}, {"h": "GHL Abadia Plaza Risaralda", "cot": 161, "conf": 7, "noches": 9, "usdConf": 838, "costo": 387, "roi": 116.5, "mes": [13, 12, 21, 23, 19, 18, 22, 13, 20]}, {"h": "GHL Monteria", "cot": 161, "conf": 4, "noches": 5, "usdConf": 789, "costo": 936, "roi": -15.7, "mes": [26, 12, 15, 14, 17, 16, 25, 20, 16]}, {"h": "Sonesta Bucaramanga Santander", "cot": 199, "conf": 5, "noches": 5, "usdConf": 648, "costo": 981, "roi": -33.9, "mes": [21, 13, 20, 27, 15, 23, 28, 21, 31]}, {"h": "Hotel Tequendama Bogotá", "cot": 271, "conf": 6, "noches": 6, "usdConf": 589, "costo": 981, "roi": -40.0, "mes": [40, 24, 30, 25, 31, 28, 40, 26, 27]}, {"h": "Sonesta Loja", "cot": 48, "conf": 3, "noches": 4, "usdConf": 433, "costo": 936, "roi": -53.7, "mes": [3, 1, 5, 9, 3, 3, 12, 9, 3]}, {"h": "GHL Collection Hamilton Cundinamarca", "cot": 67, "conf": 2, "noches": 3, "usdConf": 353, "costo": 387, "roi": -8.8, "mes": [1, 3, 5, 6, 14, 10, 10, 9, 9]}, {"h": "GHL Hotel San Lazaro Cartagena", "cot": 112, "conf": 1, "noches": 1, "usdConf": 145, "costo": 936, "roi": -84.5, "mes": [9, 5, 13, 17, 18, 7, 11, 18, 14]}, {"h": "GHL Style Barrancabermeja", "cot": 11, "conf": 1, "noches": 1, "usdConf": 93, "costo": 936, "roi": -90.1, "mes": [0, 4, 2, 2, 1, 0, 0, 1, 1]}, {"h": "Sonesta Posadas del Inca Puno", "cot": 58, "conf": 0, "noches": 0, "usdConf": 0, "costo": 936, "roi": -100.0, "mes": [7, 6, 2, 3, 6, 9, 9, 11, 5]}]}, T = D.tot, H = D.hoteles;
+const D = {"tot": {"conv": 42305, "cot": 16466, "conf": 916, "auto": 872, "staff": 44, "noches": 2255, "usdConf": 353970, "hoteles": 42, "meses": ["Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep", "Oct", "Nov"], "emailsUnic": 15721, "optin": 11635, "tels": 5736, "ratioConv": 2.5692, "costoTotal": 46312, "cmp": [{"k": "Conversión de cotizaciones en confirmaciones de alojamiento", "sub": "Del total de cotizaciones generadas, cuántas terminaron en alojamiento confirmado.", "a": "4,4 %", "b": "5,6 %", "d": "1,2 pp", "dir": "up"}, {"k": "Diálogos de consulta resueltos sin escalar al hotel", "sub": "De los temas consultados, los que Velma resolvió sin pedir contacto con el hotel.", "a": "77,8 %", "b": "83,1 %", "d": "5,3 pp", "dir": "up"}, {"k": "Ingreso por noche confirmada (RN)", "sub": "Valor medio que deja cada noche-habitación cerrada por el canal.", "a": "$125 USD", "b": "$157 USD", "d": "26,0 %", "dir": "up"}, {"k": "Confirmaciones de alojamiento con seguimiento comercial", "sub": "Confirmaciones cerradas por el hotel trabajando la información que capturó Velma.", "a": "38", "b": "44", "d": "15,8 %", "dir": "up"}, {"k": "Contactos con autorización, capturados en cotizaciones", "sub": "Personas que dejaron sus datos y autorizaron ser contactadas.", "a": "8.251", "b": "11.635", "d": "41,0 %", "dir": "up"}, {"k": "Ingreso de las confirmaciones de alojamiento", "sub": "Valor total de las confirmaciones cerradas en el período.", "a": "$331.317 USD", "b": "$353.970 USD", "d": "6,8 %", "dir": "up"}]}, "hoteles": [{"h": "GHL Sunrise San Andres", "cot": 1624, "conf": 75, "noches": 303, "usdConf": 82266, "costo": 1199, "roi": 6761.2, "mes": [171, 106, 145, 175, 167, 205, 170, 113, 133, 117, 122]}, {"h": "Sonesta Pereira", "cot": 1210, "conf": 92, "noches": 197, "usdConf": 35550, "costo": 1969, "roi": 1705.5, "mes": [127, 78, 132, 119, 88, 137, 183, 88, 103, 90, 65]}, {"h": "Park Lake Villarrica", "cot": 797, "conf": 30, "noches": 92, "usdConf": 22016, "costo": 1144, "roi": 1824.5, "mes": [104, 73, 52, 56, 67, 92, 96, 59, 50, 69, 79]}, {"h": "GHL Relax Hotel Club El Puente", "cot": 1125, "conf": 60, "noches": 161, "usdConf": 20121, "costo": 1144, "roi": 1658.8, "mes": [113, 35, 100, 88, 97, 119, 168, 82, 106, 116, 101]}, {"h": "Sonesta Cartagena", "cot": 874, "conf": 44, "noches": 121, "usdConf": 19089, "costo": 1199, "roi": 1492.1, "mes": [115, 63, 90, 63, 56, 69, 120, 83, 75, 81, 59]}, {"h": "GHL Hotel Relax Corales de Indias", "cot": 709, "conf": 33, "noches": 114, "usdConf": 14901, "costo": 1199, "roi": 1142.8, "mes": [79, 51, 69, 87, 101, 66, 86, 50, 41, 42, 37]}, {"h": "GHL Hotel Relax Costa Azul", "cot": 1232, "conf": 30, "noches": 89, "usdConf": 14810, "costo": 1144, "roi": 1194.6, "mes": [149, 111, 99, 117, 103, 129, 158, 97, 77, 97, 95]}, {"h": "GHL Grand Villavicencio", "cot": 777, "conf": 60, "noches": 123, "usdConf": 14011, "costo": 1199, "roi": 1068.6, "mes": [52, 53, 78, 66, 59, 67, 97, 53, 68, 86, 98]}, {"h": "GHL Hotel Arsenal Cartagena", "cot": 382, "conf": 23, "noches": 68, "usdConf": 12352, "costo": 1144, "roi": 979.7, "mes": [32, 15, 42, 24, 35, 21, 46, 48, 36, 45, 38]}, {"h": "Sonesta Osorno", "cot": 629, "conf": 46, "noches": 80, "usdConf": 10207, "costo": 1199, "roi": 751.3, "mes": [58, 69, 65, 52, 77, 54, 48, 40, 45, 63, 58]}, {"h": "Sonesta Arequipa", "cot": 201, "conf": 38, "noches": 90, "usdConf": 9789, "costo": 1199, "roi": 716.4, "mes": [13, 16, 8, 16, 10, 16, 37, 27, 24, 15, 19]}, {"h": "GHL Capital Bogota", "cot": 662, "conf": 41, "noches": 78, "usdConf": 8620, "costo": 1199, "roi": 618.9, "mes": [46, 60, 65, 56, 53, 62, 65, 59, 66, 61, 69]}, {"h": "GHL Style Bogota Occidente", "cot": 282, "conf": 28, "noches": 77, "usdConf": 8055, "costo": 1199, "roi": 571.8, "mes": [16, 24, 14, 26, 20, 29, 39, 24, 21, 23, 46]}, {"h": "Sonesta Ibague", "cot": 463, "conf": 36, "noches": 59, "usdConf": 7345, "costo": 1144, "roi": 542.0, "mes": [29, 24, 25, 39, 49, 78, 74, 42, 22, 34, 47]}, {"h": "Sonesta el Olivar Lima", "cot": 222, "conf": 14, "noches": 48, "usdConf": 6150, "costo": 1199, "roi": 412.9, "mes": [16, 19, 19, 24, 15, 14, 28, 22, 29, 15, 21]}, {"h": "Sonesta Posadas del Inca Yucay", "cot": 120, "conf": 4, "noches": 21, "usdConf": 5792, "costo": 1144, "roi": 406.3, "mes": [11, 9, 13, 13, 12, 11, 10, 11, 12, 11, 7]}, {"h": "GHL Style Neiva", "cot": 344, "conf": 26, "noches": 54, "usdConf": 5558, "costo": 1199, "roi": 363.6, "mes": [21, 16, 27, 35, 47, 60, 41, 26, 22, 29, 20]}, {"h": "Sonesta Valledupar", "cot": 488, "conf": 23, "noches": 41, "usdConf": 5157, "costo": 1199, "roi": 330.1, "mes": [32, 12, 58, 64, 45, 47, 55, 39, 41, 38, 57]}, {"h": "Sonesta Bogota", "cot": 203, "conf": 14, "noches": 33, "usdConf": 4510, "costo": 1199, "roi": 276.1, "mes": [22, 13, 27, 15, 14, 15, 18, 19, 13, 28, 19]}, {"h": "Sonesta Cali", "cot": 282, "conf": 18, "noches": 38, "usdConf": 4270, "costo": 1199, "roi": 256.1, "mes": [17, 20, 32, 23, 24, 22, 26, 25, 33, 36, 24]}, {"h": "Geotel Antofagasta", "cot": 318, "conf": 23, "noches": 55, "usdConf": 3911, "costo": 1199, "roi": 226.2, "mes": [28, 30, 41, 36, 34, 29, 19, 16, 20, 37, 28]}, {"h": "GHL Barranquilla Atlantico", "cot": 422, "conf": 16, "noches": 35, "usdConf": 3729, "costo": 1199, "roi": 211.0, "mes": [46, 20, 54, 34, 44, 54, 50, 24, 30, 24, 42]}, {"h": "Bioxury Bogota", "cot": 148, "conf": 9, "noches": 22, "usdConf": 3620, "costo": 1144, "roi": 216.4, "mes": [12, 11, 14, 20, 16, 8, 17, 12, 14, 17, 7]}, {"h": "Biohotel Organic Suites Bogota", "cot": 152, "conf": 13, "noches": 25, "usdConf": 3299, "costo": 1144, "roi": 188.4, "mes": [10, 12, 18, 16, 7, 19, 9, 12, 17, 16, 16]}, {"h": "Latam Hotel Plaza Pradera Quetzaltenango", "cot": 246, "conf": 10, "noches": 21, "usdConf": 3088, "costo": 1144, "roi": 169.9, "mes": [15, 17, 26, 27, 23, 25, 20, 18, 21, 22, 32]}, {"h": "GHL Porton Medellin", "cot": 192, "conf": 9, "noches": 26, "usdConf": 2965, "costo": 1144, "roi": 159.2, "mes": [17, 10, 23, 25, 22, 14, 18, 10, 19, 11, 23]}, {"h": "Hotel Tequendama Bogotá", "cot": 329, "conf": 19, "noches": 34, "usdConf": 2914, "costo": 1199, "roi": 143.0, "mes": [39, 24, 30, 25, 31, 28, 38, 26, 27, 29, 32]}, {"h": "Geotel Calama", "cot": 156, "conf": 12, "noches": 23, "usdConf": 2786, "costo": 1199, "roi": 132.4, "mes": [13, 15, 6, 17, 13, 15, 19, 16, 16, 15, 11]}, {"h": "Makani Luxury Wanderlust", "cot": 239, "conf": 4, "noches": 4, "usdConf": 2674, "costo": 473, "roi": 465.3, "mes": [25, 29, 34, 24, 21, 18, 9, 13, 18, 31, 17]}, {"h": "GHL Collection Armeria Real Bolivar", "cot": 80, "conf": 4, "noches": 14, "usdConf": 2630, "costo": 473, "roi": 456.0, "mes": [7, 3, 14, 9, 5, 1, 3, 5, 7, 9, 17]}, {"h": "Sonesta Bucaramanga Santander", "cot": 247, "conf": 12, "noches": 23, "usdConf": 2446, "costo": 1199, "roi": 104.0, "mes": [21, 13, 20, 27, 15, 23, 28, 21, 31, 26, 22]}, {"h": "Sonesta Cusco", "cot": 174, "conf": 5, "noches": 24, "usdConf": 2118, "costo": 1199, "roi": 76.6, "mes": [24, 9, 15, 25, 15, 9, 20, 17, 16, 15, 9]}, {"h": "GHL Style Yopal", "cot": 145, "conf": 14, "noches": 20, "usdConf": 1935, "costo": 1144, "roi": 69.1, "mes": [12, 9, 15, 8, 14, 14, 14, 10, 13, 19, 17]}, {"h": "GHL Collection 93", "cot": 94, "conf": 4, "noches": 10, "usdConf": 1355, "costo": 473, "roi": 186.5, "mes": [3, 8, 5, 7, 9, 1, 14, 14, 15, 10, 8]}, {"h": "GHL Monteria", "cot": 178, "conf": 7, "noches": 8, "usdConf": 1098, "costo": 1144, "roi": -4.0, "mes": [26, 14, 15, 14, 17, 16, 25, 20, 16, 9, 6]}, {"h": "GHL Abadia Plaza Risaralda", "cot": 191, "conf": 9, "noches": 11, "usdConf": 945, "costo": 473, "roi": 99.8, "mes": [13, 12, 22, 23, 19, 18, 23, 13, 20, 14, 14]}, {"h": "GHL Lago Titicaca", "cot": 153, "conf": 4, "noches": 4, "usdConf": 923, "costo": 1199, "roi": -23.0, "mes": [6, 17, 19, 12, 21, 10, 26, 13, 8, 13, 8]}, {"h": "Sonesta Loja", "cot": 63, "conf": 3, "noches": 4, "usdConf": 433, "costo": 1066, "roi": -59.4, "mes": [3, 1, 5, 9, 3, 3, 12, 9, 3, 11, 4]}, {"h": "GHL Collection Hamilton Cundinamarca", "cot": 80, "conf": 2, "noches": 3, "usdConf": 316, "costo": 469, "roi": -32.6, "mes": [1, 3, 5, 6, 14, 10, 10, 9, 9, 7, 6]}, {"h": "GHL Hotel San Lazaro Cartagena", "cot": 153, "conf": 1, "noches": 1, "usdConf": 130, "costo": 1102, "roi": -88.2, "mes": [9, 5, 13, 17, 18, 7, 11, 18, 14, 27, 14]}, {"h": "GHL Style Barrancabermeja", "cot": 15, "conf": 1, "noches": 1, "usdConf": 86, "costo": 1066, "roi": -91.9, "mes": [0, 4, 2, 2, 1, 0, 0, 1, 1, 1, 3]}, {"h": "Sonesta Posadas del Inca Puno", "cot": 65, "conf": 0, "noches": 0, "usdConf": 0, "costo": 1040, "roi": -100.0, "mes": [7, 6, 2, 3, 6, 9, 9, 11, 5, 5, 2]}]}, T = D.tot, H = D.hoteles;
 const NV='#023859', BB='#6399BA', POS='#74AD52', GY='#808080';
 function mil(v){ return String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g,'.'); }
 function dec(v,d){ const s=Math.abs(v).toFixed(d).split('.');
@@ -451,7 +483,7 @@ function enhanceTable(tblId, inputId, cntId, unit){
 
 /* Comparativo 2025 / 2026 */
 (function(){
-  let s='<thead><tr><th>Indicador</th><th>Ene–ago 2025</th><th>Ene–ago 2026</th><th>Variación</th></tr></thead><tbody>';
+  let s='<thead><tr><th>Indicador</th><th>Ene–nov 2025</th><th>Ene–nov 2026</th><th>Variación</th></tr></thead><tbody>';
   T.cmp.forEach(function(r){
     var cls = r.dir==='flat' ? 'd-neu' : 'd-pos';
     var mk  = r.dir==='flat' ? '−' : (r.dir==='down' ? '▼ −' : '▲ +');
@@ -521,7 +553,7 @@ function renderVol(mode){
   document.getElementById('tbl_vol').innerHTML=s;
   enhanceTable('tbl_vol','q_vol','c_vol','hoteles');
   document.getElementById('volnote').innerHTML = esConv
-    ? 'Conversaciones atendidas por Velma, por hotel y por mes. El reporte de la plataforma entrega el total de conversaciones a nivel de portafolio, no por propiedad: el detalle mostrado se distribuye en proporción a las cotizaciones de cada hotel, con base en las 35.531 conversaciones del período.'
+    ? 'Conversaciones atendidas por Velma, por hotel y por mes. El reporte de la plataforma entrega el total de conversaciones a nivel de portafolio, no por propiedad: el detalle mostrado se distribuye en proporción a las cotizaciones de cada hotel, con base en las 42.305 conversaciones del período.'
     : 'Cotizaciones de alojamiento generadas por Velma, por hotel y por mes.';
 }
 renderVol('cot');
